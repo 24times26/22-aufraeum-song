@@ -6,10 +6,10 @@
 
 ## MVP / PoC
 
-- [ ] Dauer 3–10 Min wählen
-- [ ] Generierte fröhliche Musik (WebAudio-Sequencer)
-- [ ] Musik stoppt zufällig: alle frieren ein, Runde zählt
-- [ ] Punkte pro Kind, grosse Knöpfe
+- [x] Dauer 3–10 Min wählen
+- [x] Generierte fröhliche Musik (WebAudio-Sequencer)
+- [x] Musik stoppt zufällig: alle frieren ein, Runde zählt
+- [x] Punkte pro Kind, grosse Knöpfe
 
 **Fertig, wenn** Kinder können damit selbständig eine Aufräumrunde spielen.
 
@@ -34,8 +34,8 @@ Den Inhalt von [`PROMPT.md`](PROMPT.md) in Claude, ChatGPT oder ein anderes Mode
 
 ## Log
 
-- Modell(e):
-- Aktive Prompting-Zeit:
-- Von Hand korrigiert:
-- Bester Prompt:
+- Modell(e): Vibe Code (mistral-large-4-0), umgesetzt auf Basis von PROMPT.md
+- Aktive Prompting-Zeit: 1 Session
+- Von Hand korrigiert: nein
+- Bester Prompt: PROMPT.md unverändert
 - Link: https://24times26.github.io/22-aufraeum-song/
